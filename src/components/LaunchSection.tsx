@@ -3,11 +3,12 @@ import { useInView } from 'framer-motion';
 import { useRef } from 'react';
 import { CheckCircle2, ExternalLink } from 'lucide-react';
 import logoImage from '@/assets/jiffpom-logo.jpeg';
+import solanaLogo from '@/assets/solana-logo.png';
+import pumpfunLogo from '@/assets/pumpfun-logo.png';
 
 const launchDetails = [
-  { label: 'Network', value: 'Solana', icon: '⚡' },
-  { label: 'Platform', value: 'pump.fun', icon: '🚀' },
-  { label: 'Presale', value: 'None', icon: '❌' },
+  { label: 'Network', value: 'Solana', logo: solanaLogo },
+  { label: 'Platform', value: 'pump.fun', logo: pumpfunLogo },
   { label: 'Launch Type', value: 'Fair Launch', icon: '✅' },
   { label: 'Community', value: '100% Driven', icon: '👥' },
 ];
@@ -72,7 +73,11 @@ const LaunchSection = () => {
                   animate={isInView ? { opacity: 1, y: 0 } : {}}
                   transition={{ duration: 0.4, delay: 0.4 + index * 0.1 }}
                 >
-                  <span className="text-2xl">{detail.icon}</span>
+                  {detail.logo ? (
+                    <img src={detail.logo} alt={detail.label} className="w-8 h-8 object-contain" />
+                  ) : (
+                    <span className="text-2xl">{detail.icon}</span>
+                  )}
                   <div>
                     <p className="text-muted-foreground text-sm">{detail.label}</p>
                     <p className="text-foreground font-display font-bold text-lg">{detail.value}</p>
