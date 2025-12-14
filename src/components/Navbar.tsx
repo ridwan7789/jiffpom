@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { useState, useEffect } from 'react';
-import { Menu, X, ExternalLink } from 'lucide-react';
+import { Menu, X, ExternalLink, Twitter, Instagram } from 'lucide-react';
 import logoImage from '@/assets/jiffpom-logo.jpeg';
 
 const navLinks = [
@@ -35,7 +35,7 @@ const Navbar = () => {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <a href="#" className="flex items-center gap-3">
-            <img 
+            <img
               src={logoImage}
               alt="JIFFPOM"
               className="w-10 h-10 rounded-full border-2 border-primary/30"
@@ -58,10 +58,30 @@ const Navbar = () => {
             ))}
           </div>
 
-          {/* CTA Button */}
-          <div className="hidden md:block">
+          {/* Social Icons and CTA Button */}
+          <div className="hidden md:flex items-center gap-3">
             <a
-              href="#"
+              href="https://twitter.com/i/communities/2000248558352801981"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-2.5 rounded-full bg-card border border-border/50 hover:border-primary/50 hover:bg-primary/10 transition-all duration-300"
+              aria-label="Twitter"
+            >
+              <Twitter className="w-4 h-4 text-foreground" />
+            </a>
+            <a
+              href="https://www.instagram.com/jiffpom"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-2.5 rounded-full bg-card border border-border/50 hover:border-christmas-red/50 hover:bg-christmas-red/10 transition-all duration-300"
+              aria-label="Instagram"
+            >
+              <Instagram className="w-4 h-4 text-foreground" />
+            </a>
+            <a
+              href="https://www.pump.fun/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-2.5 bg-gradient-to-r from-primary to-gold-light text-primary-foreground font-display font-semibold rounded-lg transition-all duration-300 hover:scale-105"
             >
               <ExternalLink className="w-4 h-4" />
@@ -98,8 +118,32 @@ const Navbar = () => {
                   {link.label}
                 </a>
               ))}
+              <div className="flex gap-3 pt-2">
+                <a
+                  href="https://twitter.com/i/communities/2000248558352801981"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 bg-card border border-border/50 text-foreground font-display font-semibold rounded-lg"
+                  aria-label="Twitter"
+                >
+                  <Twitter className="w-4 h-4" />
+                  Twitter
+                </a>
+                <a
+                  href="https://www.instagram.com/jiffpom"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 bg-card border border-border/50 text-foreground font-display font-semibold rounded-lg"
+                  aria-label="Instagram"
+                >
+                  <Instagram className="w-4 h-4" />
+                  Instagram
+                </a>
+              </div>
               <a
-                href="#"
+                href="https://www.pump.fun/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-gradient-to-r from-primary to-gold-light text-primary-foreground font-display font-semibold rounded-lg mt-2"
               >
                 <ExternalLink className="w-4 h-4" />

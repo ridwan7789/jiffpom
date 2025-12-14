@@ -10,7 +10,7 @@ const SocialSection = () => {
   return (
     <section id="social" className="py-24 relative overflow-hidden" ref={ref}>
       <div className="container mx-auto px-4 relative z-10">
-        <motion.div 
+        <motion.div
           className="text-center mb-12"
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
@@ -28,7 +28,7 @@ const SocialSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
           {/* Instagram Card */}
           <motion.a
-            href="https://instagram.com/jiffpom"
+            href="https://www.instagram.com/jiffpom"
             target="_blank"
             rel="noopener noreferrer"
             className="group relative p-8 rounded-2xl bg-gradient-to-br from-[#833ab4] via-[#fd1d1d] to-[#fcb045] overflow-hidden"
@@ -55,7 +55,7 @@ const SocialSection = () => {
 
           {/* X (Twitter) Card */}
           <motion.a
-            href="#"
+            href="https://twitter.com/i/communities/2000248558352801981"
             target="_blank"
             rel="noopener noreferrer"
             className="group relative p-8 rounded-2xl bg-card border border-border/50 hover:border-primary/50 transition-all duration-300 overflow-hidden"
@@ -82,7 +82,7 @@ const SocialSection = () => {
         </div>
 
         {/* Community stats */}
-        <motion.div 
+        <motion.div
           className="mt-16 text-center"
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
@@ -91,7 +91,7 @@ const SocialSection = () => {
           <div className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-card border border-border/50">
             <Users className="w-5 h-5 text-primary" />
             <span className="text-foreground font-medium">Join thousands of $JIFFPOM holders</span>
-            <span className="text-2xl">🐕</span>
+            <span className="text-2xl">🎅</span>
           </div>
         </motion.div>
       </div>
