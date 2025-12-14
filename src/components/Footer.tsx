@@ -71,10 +71,10 @@ const Footer = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <p className="text-muted-foreground text-sm">
-              © 2024 JIFFPOM. All rights reserved.
+              © 2025 JIFFPOM. All rights reserved.
             </p>
             <p className="text-muted-foreground/60 text-xs mt-1">
-              Official affiliated with the official JIFFPOM brand.
+              affiliated with the official JIFFPOM brand.
             </p>
           </motion.div>
         </div>
