@@ -6,11 +6,13 @@ import LaunchSection from '@/components/LaunchSection';
 import SocialSection from '@/components/SocialSection';
 import Footer from '@/components/Footer';
 import Snowfall from '@/components/Snowfall';
+import ChristmasMusic from '@/components/ChristmasMusic';
 
 const Index = () => {
   return (
     <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
       <Snowfall />
+      <ChristmasMusic />
       <Navbar />
       <main>
         <HeroSection />
