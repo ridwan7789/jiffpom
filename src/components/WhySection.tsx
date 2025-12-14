@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { useInView } from 'framer-motion';
 import { useRef } from 'react';
 import { Globe, Snowflake, Zap, Users, TrendingUp } from 'lucide-react';
+import solanaLogo from '@/assets/solana-logo.png';
 
 const features = [
   {
@@ -96,7 +97,7 @@ const WhySection = () => {
               <div className="relative z-10">
                 <div className={`inline-flex items-center justify-center w-14 h-14 rounded-xl bg-${feature.color}/10 border border-${feature.color}/30 mb-6`}>
                   {feature.hasImage ? (
-                    <img src="/src/assets/solana-logo.png" alt="Solana Logo" className="w-7 h-7" />
+                    <img src={solanaLogo} alt="Solana Logo" className="w-7 h-7" />
                   ) : (
                     <feature.icon className={`w-7 h-7 ${feature.color === 'primary' ? 'text-primary' : feature.color === 'christmas-red' ? 'text-christmas-red' : 'text-christmas-green'}`} />
                   )}
